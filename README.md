@@ -7,7 +7,7 @@
 
 
 
-- 🌱 I’m currently learning **JavaFx**
+- 🌱 I’m currently learning **Deep Learning**
 
 - 📫 How to reach me **tanvirtasinofficial@gmail.com**
 
