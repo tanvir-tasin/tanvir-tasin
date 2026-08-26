@@ -9,7 +9,7 @@
 
 ### 🔭 What I'm Working On
 - 🧠 **Deep Learning:** Writing custom neural network architectures from scratch using foundational mathematics.
-- 🔬 **Research:** Organizing an independent empirical research paper on second-order optimization strategies for clinical diagnostic architectures.
+- 🔬 **Research:** Organizing an empirical research paper on second-order optimization strategies for clinical diagnostic architectures.
 - 🌱 **Currently learning:** Advanced algorithmic optimization and embedded physical computing systems.
 
 - 📫 **How to reach me:** **[tanvirtasinofficial@gmail.com](mailto:tanvirtasinofficial@gmail.com)**
