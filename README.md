@@ -11,6 +11,15 @@
 - 🧠 **Deep Learning:** Writing custom neural network architectures from scratch using foundational mathematics.
 - 🔬 **Research:** Organizing an empirical research paper on second-order optimization strategies for clinical diagnostic architectures.
 - 🌱 **Currently learning:** Advanced algorithmic optimization and embedded physical computing systems.
+  
+
+<p align="center">
+  <a href="https://github.io">
+    <strong>🌐 Visit My Portfolio: tanvir-tasin.github.io</strong>
+  </a>
+</p>
+
+
 
 - 📫 **How to reach me:** **[tanvirtasinofficial@gmail.com](mailto:tanvirtasinofficial@gmail.com)**
 
